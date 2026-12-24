@@ -1,6 +1,6 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
-<title>Fundi Fasta home repairs, Dar es Salaam (design concept)</title>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Fundi Fasta: electrical, plumbing, painting, carpentry, AC and fridge repairs in Dar es Salaam. Pick the problem and message us on WhatsApp.">
+<title>Fundi Fasta home repairs, Dar es Salaam</title>
 <style>
 @font-face{font-family:Mont;src:url(assets/montserrat.woff2) format("woff2");font-weight:100 900}
 :root{--red:#d4282b;--deep:#8f211d;--ink:#2b1513;--lime:#d6f03c;--paper:#fff;--mist:#f3eeee}
@@ -11,7 +11,6 @@ a{color:inherit}
 :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 .hero :focus-visible{outline-color:#fff}
 .wrap{max-width:1120px;margin:auto;padding-inline:20px}
-.note{background:var(--ink);color:#fff;font-size:13px;text-align:center;padding:8px 16px}
 .hero{background:var(--red);color:#fff;padding-bottom:56px}
 .top{display:flex;align-items:center;justify-content:space-between;padding-block:14px}
 .top img{width:92px;height:92px;display:block;margin-left:-8px}
@@ -49,13 +48,12 @@ h2{font-size:clamp(28px,3.6vw,42px);line-height:1.1;font-weight:800;letter-spaci
 .story p{font-size:20px;max-width:34ch}
 .story .cta{margin-top:24px;max-width:320px}
 footer{background:var(--ink);color:#fff;padding-block:28px}
-footer .wrap{display:flex;flex-wrap:wrap;gap:6px 32px;justify-content:space-between}
+footer .wrap{display:flex;align-items:center;flex-wrap:wrap;gap:6px 32px;justify-content:space-between}
 footer a{display:inline-flex;align-items:center;min-height:44px}
 @media(min-width:900px){.main{grid-template-columns:1fr 1fr;grid-template-rows:auto 1fr;column-gap:56px}.house{grid-column:2;grid-row:1/3;margin-top:-12px}.msg{align-self:start}}
 @media(max-width:640px){section{padding-block:48px}.how ol,.story{grid-template-columns:1fr;gap:20px}.jobs{grid-template-columns:1fr 1fr}.jobs li:first-child{grid-column:1/-1}.rooms{width:90%}.room{font-size:15px;min-height:76px;padding:12px}.top img{width:80px;height:80px}}
 .jobs{padding:0;list-style:none}
 </style></head><body>
-<div class="note" data-t="note"></div>
 <header class="hero"><div class="wrap">
 <div class="top"><img src="assets/logo.png" alt="Fundi Fasta. Home repairs, fast."><div class="lang" role="group" aria-label="Language"><button data-l="en">English</button><button data-l="sw">Kiswahili</button></div></div>
 <div class="main">
@@ -74,13 +72,13 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
 <footer><div class="wrap"><span data-t="foot"></span><a class="ig">Instagram @fundifasta.dar</a></div></footer>
 <script>
 const WA='https://wa.me/message/WHL5O4YTICUSL1',IG='https://www.instagram.com/fundifasta.dar/';
-const T={en:{note:'Design concept. Not an official Fundi Fasta page.',h1:'What needs fixing at home?',lead:'Tap the problem. We’ll write the WhatsApp message, and you send it to Fundi Fasta in Dar es Salaam.',
+const T={en:{h1:'What needs fixing at home?',lead:'Tap the problem. We’ll write the WhatsApp message, and you send it to Fundi Fasta in Dar es Salaam.',
 rooms:['Roof is leaking','Power is not working','AC is not cooling','Fridge is not cooling','Pipe or tap is leaking','Door or cupboard is broken','Walls need painting'],
 area:'Your area in Dar es Salaam',ph:'For example, Mikocheni',msg:(p,a)=>`Hello Fundi Fasta. ${p}.${a?` I am in ${a}.`:''} Can you help?`,send:'Copy message and open WhatsApp',hint:'Paste the message into the chat, then send it.',ok:'Message copied. Paste it into the chat.',no:'Could not copy. Type the message above into the chat.',
 jobs:'Recent jobs',j1:'A whole house without electricity on a Saturday night',j2:'What was hiding inside an AC unit',j3:'Putting up a Christmas display',
 how:'How to get a fundi',s1:'Pick the problem',s1b:'Electrical, plumbing, painting, carpentry, AC, fridge or roof.',s2:'Send it on WhatsApp',s2b:'Add your area, and a photo if you have one.',s3:'Agree the job',s3b:'Settle the time and price in the chat before work starts.',
 why:'Started by people who needed a fundi',whyb:'We needed several repairs, and finding reliable people wasn’t easy. That’s why we created Fundi Fasta.',wa:'Open WhatsApp',foot:'Fundi Fasta, home repairs in Dar es Salaam'},
-sw:{note:'Mfano wa muundo. Si ukurasa rasmi wa Fundi Fasta.',h1:'Nini kinahitaji kutengenezwa nyumbani?',lead:'Gusa tatizo lako. Tutaandika ujumbe wa WhatsApp, nawe utautuma kwa Fundi Fasta, Dar es Salaam.',
+sw:{h1:'Nini kinahitaji kutengenezwa nyumbani?',lead:'Gusa tatizo lako. Tutaandika ujumbe wa WhatsApp, nawe utautuma kwa Fundi Fasta, Dar es Salaam.',
 rooms:['Paa linavuja','Umeme haufanyi kazi','AC haipoozi','Friji haipoozi','Bomba linavuja','Mlango au kabati limeharibika','Kuta zinahitaji rangi'],
 area:'Eneo lako Dar es Salaam',ph:'Kwa mfano, Mikocheni',msg:(p,a)=>`Habari Fundi Fasta. ${p}.${a?` Nipo ${a}.`:''} Mnaweza kunisaidia?`,send:'Nakili ujumbe na ufungue WhatsApp',hint:'Bandika ujumbe kwenye mazungumzo, kisha utume.',ok:'Ujumbe umenakiliwa. Ubandike kwenye mazungumzo.',no:'Imeshindikana kunakili. Andika ujumbe ulio hapo juu kwenye mazungumzo.',
 jobs:'Kazi za karibuni',j1:'Nyumba nzima bila umeme Jumamosi usiku',j2:'Kilichokuwa ndani ya AC',j3:'Kuweka mapambo ya Krismasi',
